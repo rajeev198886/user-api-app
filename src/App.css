@@ -1,0 +1,180 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  min-block-size:100vh;
+
+  background:
+  linear-gradient(
+    135deg,
+    #0f172a,
+    #1e3a8a,
+    #7c3aed
+  );
+
+  color:white;
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:20px 40px;
+
+  background:
+  rgba(255,255,255,0.1);
+
+  backdrop-filter:blur(10px);
+}
+
+header h1{
+  color:white;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-inline-start:20px;
+}
+
+.counter{
+
+  text-align:center;
+
+  font-size:24px;
+
+  font-weight:bold;
+
+  margin:25px;
+
+  color:#67e8f9;
+}
+
+.container{
+
+  display:grid;
+
+  grid-template-columns:
+  350px 1fr;
+
+  gap:25px;
+
+  padding:20px;
+}
+
+.form-box,
+.student-box{
+
+  background:
+  rgba(255,255,255,0.12);
+
+  backdrop-filter:blur(15px);
+
+  border-radius:25px;
+
+  padding:25px;
+
+  box-shadow:
+  0 8px 25px rgba(0,0,0,0.4);
+}
+
+.form-box h2{
+  margin-block-end:20px;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+input{
+  padding:14px;
+  border:none;
+  border-radius:12px;
+}
+
+button{
+  padding:14px;
+
+  border:none;
+
+  border-radius:12px;
+
+  cursor:pointer;
+
+  color:white;
+
+  background:
+  linear-gradient(
+    135deg,
+    #06b6d4,
+    #3b82f6
+  );
+
+  transition:.3s;
+}
+
+button:hover{
+  transform:scale(1.05);
+}
+
+.search{
+  inline-size:100%;
+  margin-block-end:20px;
+}
+
+.student-card{
+
+  background:
+  rgba(255,255,255,0.15);
+
+  padding:20px;
+
+  border-radius:20px;
+
+  margin-block-end:15px;
+}
+
+.student-card h3{
+  margin-block-end:10px;
+}
+
+.student-card p{
+  margin:8px 0;
+}
+
+.delete-btn{
+
+  margin-block-start:10px;
+
+  background:
+  linear-gradient(
+    135deg,
+    #ef4444,
+    #dc2626
+  );
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  margin-block-start:20px;
+}
+
+@media(max-width:768px){
+
+  .container{
+    grid-template-columns:1fr;
+  }
+
+  header{
+    flex-direction:column;
+    gap:15px;
+  }
+}
